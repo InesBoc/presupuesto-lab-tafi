@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Presupuesto",
+    "slug": "lab-presupuesto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/lab-Tafi.png",
+    "scheme": "labpresupuesto",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "package": "com.laboratoriodelmilagro.presupuesto",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/lab-Tafi.png",
+        "backgroundImage": "./assets/images/lab-Tafi.png",
+        "monochromeImage": "./assets/images/lab-Tafi.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/lab-Tafi.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "bf26c36e-a5c4-456d-8225-42cb06ceaaee"
+      }
+    }
+  }
+}

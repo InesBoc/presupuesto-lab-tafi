@@ -1,0 +1,2067 @@
+[
+  {
+    "codigo": "660002",
+    "nombre": "ACETONURIA.",
+    "nbu": 1
+  },
+  {
+    "codigo": "660004",
+    "nombre": "ACIDIMETRIA GASTRICA , CURVA DE",
+    "nbu": 3
+  },
+  {
+    "codigo": "660005",
+    "nombre": "ÁCIDO BASE, Estado Ácido Base (EAB).",
+    "nbu": 15
+  },
+  {
+    "codigo": "660006",
+    "nombre": "ACTH - HORMONA ADRENOCORTICOTROFINA.",
+    "nbu": 12
+  },
+  {
+    "codigo": "660001",
+    "nombre": "ACTO BIOQUÍMICO",
+    "nbu": 3
+  },
+  {
+    "codigo": "661001",
+    "nombre": "ACTO BIOQUÍMICO DE INTERNACION - (ABI)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660007",
+    "nombre": "ADDIS, RECUENTO DE",
+    "nbu": 2
+  },
+  {
+    "codigo": "662446",
+    "nombre": "ADENOVIRUS - PCR",
+    "nbu": 90
+  },
+  {
+    "codigo": "662444",
+    "nombre": "ADENOVIRUS, Ag.",
+    "nbu": 24
+  },
+  {
+    "codigo": "660009",
+    "nombre": "ADRENALINA, plasmática (CATECOLAMINA plasmática)",
+    "nbu": 25
+  },
+  {
+    "codigo": "660010",
+    "nombre": "ADRENALINA, urinaria  (CATECOLAMINA urinaria)",
+    "nbu": 25
+  },
+  {
+    "codigo": "660014",
+    "nombre": "AGLUTININAS del SISTEMAS ABO.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660015",
+    "nombre": "ALBUMINA - sérica",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660016",
+    "nombre": "ALCOHOL DEHIDROGENASA, ADH.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660017",
+    "nombre": "ALCOHOL ETÍLICO - sangre (ALCOHOLEMIA)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660018",
+    "nombre": "ALDOLASA (Ald)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660019",
+    "nombre": "ALDOSTERONA.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660020",
+    "nombre": "ALFA FETO PROTEINA (AFP)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660022",
+    "nombre": "AMILASA - sérica.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660023",
+    "nombre": "AMILASA - urinaria.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660025",
+    "nombre": "AMINOÁCIDOS FRACCIONADOS (Cromatografía - por fracción) -cualitativo",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "660027",
+    "nombre": "AMINOACIDURIA FRACCIONADA (Cromatografía - por fracción) -cualitativo",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "660029",
+    "nombre": "AMNIOTICO, LÍQUIDO (Espectrofotometría - Test de Lisley)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660028",
+    "nombre": "AMNIOTICO, LÍQUIDO CELULAS NARANJAS.",
+    "nbu": 1
+  },
+  {
+    "codigo": "660030",
+    "nombre": "AMNIOTICO, LÍQUIDO LECITINA - ESFINGOMIELINA.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660031",
+    "nombre": "AMONEMIA.",
+    "nbu": 20
+  },
+  {
+    "codigo": "662675",
+    "nombre": "ANDROSTENEDIONA, Delta 4- (∆4)",
+    "nbu": 12
+  },
+  {
+    "codigo": "660033",
+    "nombre": "ANGIOTENSINA I",
+    "nbu": 30
+  },
+  {
+    "codigo": "660035",
+    "nombre": "ANTIBIOGRAMA (ATBG)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660036",
+    "nombre": "ANTIBIOGRAMA BACILO DE KOCH (7) siete antibióticos.",
+    "nbu": 60
+  },
+  {
+    "codigo": "662709",
+    "nombre": "ANTICOAGULANTE LÚPICO",
+    "nbu": 30
+  },
+  {
+    "codigo": "660042",
+    "nombre": "ANTICUERPO ANTIMUSCULO LISO (ASMA), (IFI)",
+    "nbu": 7
+  },
+  {
+    "codigo": "660063",
+    "nombre": "ANTICUERPOS Anti- HIV (ELISA)",
+    "nbu": 11
+  },
+  {
+    "codigo": "660040",
+    "nombre": "ANTICUERPOS ANTIGLOMERULAR , (IFI)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660041",
+    "nombre": "ANTICUERPOS ANTIMEMBRANA BASAL, (IFI)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660046",
+    "nombre": "ANTICUERPOS ANTITIROGLOBULINA (ATG)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660049",
+    "nombre": "ANTIDESIXIRRIBONUCLEASA - ADNEASA – Anti-DNA.",
+    "nbu": 9
+  },
+  {
+    "codigo": "660051",
+    "nombre": "ANTIESTREPTOLISINAS \"O\" (ASO / ASTO / AELO),\r\ncuantitativa",
+    "nbu": 6
+  },
+  {
+    "codigo": "660053",
+    "nombre": "ANTIFÚNGICOS - PRUEBA DE SENSIBILIDAD",
+    "nbu": 15
+  },
+  {
+    "codigo": "661000",
+    "nombre": "ANTIGENO PROSTATICO ESPECÍFICO TOTAL - PSA-t",
+    "nbu": 18
+  },
+  {
+    "codigo": "662734",
+    "nombre": "ANTÍGENO PROSTÁTICO ESPECÍFICO, Libre+Total (PSA- L+T)",
+    "nbu": 36
+  },
+  {
+    "codigo": "660055",
+    "nombre": "ANTIMITOCONDRIALES , ANTICUERPOS (AMA)",
+    "nbu": 7
+  },
+  {
+    "codigo": "662790",
+    "nombre": "ANTIMULLERIANA, HORMONA (HAM)",
+    "nbu": 75
+  },
+  {
+    "codigo": "660056",
+    "nombre": "ANTINUCLEARES ANTICUERPOS (FAN / ANA / AAN)",
+    "nbu": 7
+  },
+  {
+    "codigo": "660057",
+    "nombre": "ANTITRIPSINA, Alfa 1 (α1 AT) - Líq. Pleural o Mat. Fecal o Sérica - C/U - (por I.D.-Cuantitativa)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660058",
+    "nombre": "ANTITROMBINA III - con calibración de tres (3) puntos.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660059",
+    "nombre": "ARSENICO (As) - sérico o urinario.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660060",
+    "nombre": "ASCORBICO, ÁCIDO - sérico",
+    "nbu": 30
+  },
+  {
+    "codigo": "660101",
+    "nombre": "BACILOSCOPIA DIRECTA - ZIEHL NEELSEN (por muestra)",
+    "nbu": 4
+  },
+  {
+    "codigo": "660103",
+    "nombre": "BACILOSCOPIA, (IFI - por muestra)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660102",
+    "nombre": "BACILOSCOPIA, DIRECTA y CULTIVO (por muestra)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660104",
+    "nombre": "BACTERIOLOGIA, DIRECTA (Coloración de Gram)",
+    "nbu": 2
+  },
+  {
+    "codigo": "660105",
+    "nombre": "BACTERIOLOGICO, DIRECTO-CULTIVO e IDENTIFICACIÓN del GÉRMEN",
+    "nbu": 7
+  },
+  {
+    "codigo": "660107",
+    "nombre": "BARBITÚRICOS - urinarios.",
+    "nbu": 17.5
+  },
+  {
+    "codigo": "660108",
+    "nombre": "BENCE- JONES, PROTEINAS de (HPLC / IMF)",
+    "nbu": 30
+  },
+  {
+    "codigo": "663025",
+    "nombre": "Beta CROSS LAPS - CTX-C - TELOPÉPTIDO DE COLÁGENO TIPO I",
+    "nbu": 32
+  },
+  {
+    "codigo": "660110",
+    "nombre": "BILIRRUBINEMIA TOTAL, DIRECTA E INDIRECTA.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660111",
+    "nombre": "BILIRRUBINURIA.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660120",
+    "nombre": "C3 - COMPLEMENTO",
+    "nbu": 5
+  },
+  {
+    "codigo": "660121",
+    "nombre": "C4 - COMPLEMENTO",
+    "nbu": 5
+  },
+  {
+    "codigo": "661120",
+    "nombre": "CA 15. 3  (MARCADOR  TUMORAL de MAMA)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660130",
+    "nombre": "CADENA LIVIANA KAPPA Y LAMBDA - sérico (IMF)",
+    "nbu": 40
+  },
+  {
+    "codigo": "660131",
+    "nombre": "CADENA LIVIANA KAPPA Y LAMBDA - urinario (IMF)",
+    "nbu": 40
+  },
+  {
+    "codigo": "660132",
+    "nombre": "CADMIO (Cd) - urinario.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660133",
+    "nombre": "CALCEMIA TOTAL (Ca)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660136",
+    "nombre": "CALCIO - urinario.",
+    "nbu": 2
+  },
+  {
+    "codigo": "660134",
+    "nombre": "CALCIO IONICO.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660137",
+    "nombre": "CALCITONINA - sérica.",
+    "nbu": 16
+  },
+  {
+    "codigo": "660138",
+    "nombre": "CALCULO - urinario.",
+    "nbu": 12
+  },
+  {
+    "codigo": "663384",
+    "nombre": "CARDIOLIPINAS, Ac. IgA Anti-",
+    "nbu": 20
+  },
+  {
+    "codigo": "663392",
+    "nombre": "CARDIOLIPINAS, Ac. IgG Anti-",
+    "nbu": 18
+  },
+  {
+    "codigo": "663401",
+    "nombre": "CARDIOLIPINAS, Ac. IgM Anti-",
+    "nbu": 18
+  },
+  {
+    "codigo": "660140",
+    "nombre": "CARIOTIPO, MAPA CROMOSOMICO.",
+    "nbu": 107
+  },
+  {
+    "codigo": "660141",
+    "nombre": "CAROTENO BETA - sérico.",
+    "nbu": 22
+  },
+  {
+    "codigo": "661011",
+    "nombre": "CD4 - SUB POBLACIÓN LINFOCITARIA por Citom. de\r\nflujo",
+    "nbu": 35
+  },
+  {
+    "codigo": "661015",
+    "nombre": "CD8 - SUB POBLACIÓN LINFOCITARIA por Citom. de\r\nflujo",
+    "nbu": 35
+  },
+  {
+    "codigo": "660144",
+    "nombre": "CEA - ANTÍGENO CARCINOEMBRIOGENICO.",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "660148",
+    "nombre": "CELULAS NEOPLASICAS - líquidos, exudados, trasudados.",
+    "nbu": 9
+  },
+  {
+    "codigo": "660151",
+    "nombre": "CERULOPLASMINA.",
+    "nbu": 6
+  },
+  {
+    "codigo": "660152",
+    "nombre": "CETOGENOESTEROIDES - urinarios.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660154",
+    "nombre": "CETONEMIA.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660241",
+    "nombre": "CHAGAS (AD)",
+    "nbu": 3
+  },
+  {
+    "codigo": "660242",
+    "nombre": "CHAGAS (HAI)",
+    "nbu": 3
+  },
+  {
+    "codigo": "660243",
+    "nombre": "CHAGAS, Ac. Totales / IgG (IFI / ELISA / QL)",
+    "nbu": 8
+  },
+  {
+    "codigo": "660244",
+    "nombre": "CHAGAS, PARASITEMIA.",
+    "nbu": 6
+  },
+  {
+    "codigo": "660245",
+    "nombre": "CHAGAS, SEROLOGÍA - CONFIRMATORIO",
+    "nbu": 11
+  },
+  {
+    "codigo": "663640",
+    "nombre": "CHLAMYDIA TRACHOMATIS, Ag.",
+    "nbu": 20
+  },
+  {
+    "codigo": "661020",
+    "nombre": "CHLAMYDIAS PNEUMONIAE, Ac. Anti- IgG",
+    "nbu": 18
+  },
+  {
+    "codigo": "660164",
+    "nombre": "CITOLOGIA EXFOLIATIVA - VAGINAL HORMONAL (por\r\ncada muestra)",
+    "nbu": 5
+  },
+  {
+    "codigo": "661025",
+    "nombre": "CITOMEGALOVIRUS, Ac. IgG Anti- (CMV-IgG)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661030",
+    "nombre": "CITOMEGALOVIRUS, Ac. IgM Anti- (CMV-IgM)",
+    "nbu": 20
+  },
+  {
+    "codigo": "663734",
+    "nombre": "CITOPLASMA DE NEUTROFILO, Ac. Anti- c/u (ANCA C, P\r\n- c/u)",
+    "nbu": 28
+  },
+  {
+    "codigo": "660167",
+    "nombre": "CITRICO, ÁCIDO - líquido seminal (ESTUDIO DEL SEMEN)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660168",
+    "nombre": "CLORO (Cl) - sérico.",
+    "nbu": 2
+  },
+  {
+    "codigo": "660169",
+    "nombre": "COAGULACION, TIEMPO DE",
+    "nbu": 1
+  },
+  {
+    "codigo": "660170",
+    "nombre": "COAGULO, RETRACCION DEL",
+    "nbu": 1
+  },
+  {
+    "codigo": "660171",
+    "nombre": "COAGULOGRAMA",
+    "nbu": 6
+  },
+  {
+    "codigo": "660172",
+    "nombre": "COBRE (Cu) - sérico.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660173",
+    "nombre": "COCAINA (Inmunocromatografía/Cromatográfico)",
+    "nbu": 17.5
+  },
+  {
+    "codigo": "661035",
+    "nombre": "COLESTEROL HDL (HDL-C)",
+    "nbu": 3
+  },
+  {
+    "codigo": "661040",
+    "nombre": "COLESTEROL LDL (LDL-C)",
+    "nbu": 4
+  },
+  {
+    "codigo": "660174",
+    "nombre": "COLESTEROL TOTAL",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "662042",
+    "nombre": "COLINESTERASA",
+    "nbu": 8
+  },
+  {
+    "codigo": "660176",
+    "nombre": "COLONIAS, RECUENTO DE.",
+    "nbu": 2
+  },
+  {
+    "codigo": "660177",
+    "nombre": "COMPATIBILIDAD - sangre materna.",
+    "nbu": 6
+  },
+  {
+    "codigo": "660178",
+    "nombre": "COMPATIBILIDAD MATRIMONIAL - sanguínea en\r\ncónyuges.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660179",
+    "nombre": "COMPLEMENTO, ACTIVIDAD TOTAL.- COMPLEMENTO 50% LISIS (CH-50)",
+    "nbu": 9
+  },
+  {
+    "codigo": "660181",
+    "nombre": "CONCENTRACIÓN DE LIQUIDOS BIOLÓGICOS.",
+    "nbu": 28
+  },
+  {
+    "codigo": "660183",
+    "nombre": "COOMBS DIRECTA MONOESPECÍFICA, PRUEBA DE (c/u)",
+    "nbu": 2
+  },
+  {
+    "codigo": "660184",
+    "nombre": "COOMBS DIRECTA POLIESPECÍFICA, PRUEBA DE",
+    "nbu": 2
+  },
+  {
+    "codigo": "660186",
+    "nombre": "COOMBS INDIRECTA",
+    "nbu": 12
+  },
+  {
+    "codigo": "660187",
+    "nombre": "COPROCULTIVO.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660188",
+    "nombre": "COPROPORFIRINAS o PORFIRINAS - materia fecal",
+    "nbu": 15
+  },
+  {
+    "codigo": "660189",
+    "nombre": "CORTISOL.",
+    "nbu": 10
+  },
+  {
+    "codigo": "661045",
+    "nombre": "CREATINFOSFOQUINASA, ISOENZIMA MB (CKMB / CPKMB)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660191",
+    "nombre": "CREATININA - en orina",
+    "nbu": 2
+  },
+  {
+    "codigo": "660192",
+    "nombre": "CREATININA - en sangre",
+    "nbu": 2
+  },
+  {
+    "codigo": "660193",
+    "nombre": "CREATININA, CLEARENCE DE DEPURACION.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660190",
+    "nombre": "CREATINQUINASA - CPK.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660194",
+    "nombre": "CRIOAGLUTININA.",
+    "nbu": 1
+  },
+  {
+    "codigo": "660195",
+    "nombre": "CRIOGLOBULINAS.",
+    "nbu": 1
+  },
+  {
+    "codigo": "660262",
+    "nombre": "DEHIDROEPIANDROSTERONA, SULFATO - DHEA-S.",
+    "nbu": 11
+  },
+  {
+    "codigo": "660264",
+    "nombre": "DESCARTABLE, MATERIAL COMPLEMENTARIO (DMC).",
+    "nbu": 1
+  },
+  {
+    "codigo": "660268",
+    "nombre": "DIGOXIN (DIGOXINA)",
+    "nbu": 15
+  },
+  {
+    "codigo": "664418",
+    "nombre": "DIMERO-D",
+    "nbu": 35
+  },
+  {
+    "codigo": "664469",
+    "nombre": "DNA, DESNATURALIZADO, Ac. Anti -",
+    "nbu": 40
+  },
+  {
+    "codigo": "660273",
+    "nombre": "DOMICILIO A MAS DE DOS (2) Kms. - ADICIONAL por\r\nc/Km.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660272",
+    "nombre": "DOMICILIO EN RADIO URBANO - HASTA DOS (2) Kms.",
+    "nbu": 10
+  },
+  {
+    "codigo": "661050",
+    "nombre": "DROGAS de ABUSO SCREENING (c/u)",
+    "nbu": 17.5
+  },
+  {
+    "codigo": "660293",
+    "nombre": "EMBARAZO, REACCIÓN INMUNOLÓGICA PARA",
+    "nbu": 3.5
+  },
+  {
+    "codigo": "664632",
+    "nombre": "ENDOMISIO, Ac. IgA Anti- (EMA IgA)",
+    "nbu": 14
+  },
+  {
+    "codigo": "664640",
+    "nombre": "ENDOMISIO, Ac. IgG Anti- (EMA IgG)",
+    "nbu": 14
+  },
+  {
+    "codigo": "660295",
+    "nombre": "EOSINÓFILOS, RECUENTO de (en moco nasal)",
+    "nbu": 1
+  },
+  {
+    "codigo": "661055",
+    "nombre": "EPSTEIN BARR, Ac. IgG/Totales Anti- (VEB / VCA IgG)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661060",
+    "nombre": "EPSTEIN BARR, Ac. IgM Anti- (VEB / VCA IgM)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660297",
+    "nombre": "ERITROSEDIMENTACION",
+    "nbu": 1
+  },
+  {
+    "codigo": "660298",
+    "nombre": "ESPERMOGRAMA BASICO (EIVE)",
+    "nbu": 28
+  },
+  {
+    "codigo": "664999",
+    "nombre": "ESTEATOCRITO (Grasas - materia fecal)",
+    "nbu": 9
+  },
+  {
+    "codigo": "660300",
+    "nombre": "ESTRADIOL (E2) - sérico",
+    "nbu": 10
+  },
+  {
+    "codigo": "660302",
+    "nombre": "ESTRIOL - sérico.",
+    "nbu": 13
+  },
+  {
+    "codigo": "660301",
+    "nombre": "ESTRIOL - urinario.",
+    "nbu": 13
+  },
+  {
+    "codigo": "660305",
+    "nombre": "ESTRONA - sérica.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660307",
+    "nombre": "ETANOL, ALCOHOL ETÍLICO - urinario. (ALCOLURIA)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660308",
+    "nombre": "EUGLOBULINAS, TEST DE",
+    "nbu": 3
+  },
+  {
+    "codigo": "660309",
+    "nombre": "EXUDADO NASOFARINGEO, CULTIVO.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660334",
+    "nombre": "FACTOR DE COAGULACION IX.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660331",
+    "nombre": "FACTOR DE COAGULACION V.",
+    "nbu": 12
+  },
+  {
+    "codigo": "660332",
+    "nombre": "FACTOR DE COAGULACION VII.",
+    "nbu": 24
+  },
+  {
+    "codigo": "660333",
+    "nombre": "FACTOR DE COAGULACION VIII.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660335",
+    "nombre": "FACTOR DE COAGULACION X.",
+    "nbu": 12
+  },
+  {
+    "codigo": "660598",
+    "nombre": "FACTOR REUMATOIDEO - ARTRITIS REUMATOIDE",
+    "nbu": 5
+  },
+  {
+    "codigo": "665102",
+    "nombre": "FACTOR V LEIDEN - PCR",
+    "nbu": 75
+  },
+  {
+    "codigo": "665119",
+    "nombre": "FACTOR VON WILLEBRAND (Inmunológico)",
+    "nbu": 60
+  },
+  {
+    "codigo": "665116",
+    "nombre": "FACTOR VON WILLEBRAND, Funcional",
+    "nbu": 70
+  },
+  {
+    "codigo": "660337",
+    "nombre": "FENILALANINA CONFIRMATORIO (HPLC)",
+    "nbu": 30
+  },
+  {
+    "codigo": "660338",
+    "nombre": "FENILALANINA, NEONATAL (PKU)",
+    "nbu": 7
+  },
+  {
+    "codigo": "660340",
+    "nombre": "FENILPIRUVICO, ÁCIDO - urinario (cualitativo)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660342",
+    "nombre": "FENOTIAZINAS.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660343",
+    "nombre": "FERREMIA (Fe)",
+    "nbu": 2
+  },
+  {
+    "codigo": "665230",
+    "nombre": "FERRITINA",
+    "nbu": 15
+  },
+  {
+    "codigo": "660345",
+    "nombre": "FIBRINOGENO - sangre.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660344",
+    "nombre": "FIBRINOGENO, PRODUCTOS DE DEGRADACION - PDF -\r\nplasmático.",
+    "nbu": 30
+  },
+  {
+    "codigo": "660349",
+    "nombre": "FISICO QUIMICO - Examen de Exudados, Trasudados.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660350",
+    "nombre": "FLUOREMIA (F)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660351",
+    "nombre": "FLUORURIA.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660352",
+    "nombre": "FOLICO, ÁCIDO.",
+    "nbu": 11
+  },
+  {
+    "codigo": "660353",
+    "nombre": "FONDO OSCURO.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660354",
+    "nombre": "FORMULA LEUCOCITARIA.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660355",
+    "nombre": "FOSFATASA ACIDA PROSTATICA (EFM).",
+    "nbu": 5
+  },
+  {
+    "codigo": "660356",
+    "nombre": "FOSFATASA ACIDA TOTAL (EFM).",
+    "nbu": 3
+  },
+  {
+    "codigo": "660361",
+    "nombre": "FOSFATASA ALCALINA - ISOENZIMAS.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660357",
+    "nombre": "FOSFATASA ALCALINA (FAL)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660360",
+    "nombre": "FOSFATASA ALCALINA TERMOESTABLE.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660362",
+    "nombre": "FOSFATEMIA (P)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660363",
+    "nombre": "FOSFATURIA (P)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660366",
+    "nombre": "FOSFORO CLEARENCE DEPURACION.",
+    "nbu": 3
+  },
+  {
+    "codigo": "661065",
+    "nombre": "FRUCTOSAMINA.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660370",
+    "nombre": "FSH - HORMONA FOLÍCULO ESTIMULANTE.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660371",
+    "nombre": "FTA/ ABS (IFI - ELISA) SIFILIS y TPHA.",
+    "nbu": 8
+  },
+  {
+    "codigo": "660373",
+    "nombre": "FUNCIONAL, EXAMEN DE MATERIA FECAL - básico",
+    "nbu": 30
+  },
+  {
+    "codigo": "665503",
+    "nombre": "GAD, Ac. Anti- Glutamico Acid Decarboxilase (ÁCIDO GLUTÁMICO DESCARBOXILASA, Ac. Anti-)",
+    "nbu": 45
+  },
+  {
+    "codigo": "660402",
+    "nombre": "GALACTOSEMIA.",
+    "nbu": 8
+  },
+  {
+    "codigo": "660404",
+    "nombre": "GASES EN SANGRE, PCO2 y PO2.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660405",
+    "nombre": "GASTRINA, sérica.",
+    "nbu": 15
+  },
+  {
+    "codigo": "665576",
+    "nombre": "GLIADINA, Ac. IgA Anti- PÉPTIDO DEAMIDADO de (DGP-IgA Anti-)",
+    "nbu": 24
+  },
+  {
+    "codigo": "665583",
+    "nombre": "GLIADINA, Ac. IgG Anti- PÉPTIDO DEAMIDADO de (DGP-IgG Anti-)",
+    "nbu": 24
+  },
+  {
+    "codigo": "665632",
+    "nombre": "GLOBULINA LIGADORA DE ANDROGENOS Y ESTROGENOS (GLAE / SHBG)",
+    "nbu": 22
+  },
+  {
+    "codigo": "660409",
+    "nombre": "GLOBULOS BLANCOS, RECUENTO DE",
+    "nbu": 1
+  },
+  {
+    "codigo": "660408",
+    "nombre": "GLOBULOS BLANCOS, RECUENTO y FORMULA -\r\nmateria fecal.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660410",
+    "nombre": "GLOBULOS ROJOS, RECUENTO DE",
+    "nbu": 1
+  },
+  {
+    "codigo": "660412",
+    "nombre": "GLUCEMIA (C/U)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660413",
+    "nombre": "GLUCEMIA, PRUEBA de SOBRECARGA (x 2 - dos\r\ndeterminaciones)",
+    "nbu": 4.5
+  },
+  {
+    "codigo": "660418",
+    "nombre": "GLUCOSA 6-FOSFATO ISOMERASA",
+    "nbu": 13
+  },
+  {
+    "codigo": "660417",
+    "nombre": "GLUCOSA en orina (C/U)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660420",
+    "nombre": "GLUTAMIL TRANSPEPTIDASA. Gamma-",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "660430",
+    "nombre": "GRAHAM, TEST DE",
+    "nbu": 3
+  },
+  {
+    "codigo": "660432",
+    "nombre": "GRASAS, CUANTITATIVO (Van de Kamer) - materia fecal",
+    "nbu": 15
+  },
+  {
+    "codigo": "660433",
+    "nombre": "GRUPO SANGUÍNEO y FACTOR Rho - Du / Dµ",
+    "nbu": 5
+  },
+  {
+    "codigo": "660463",
+    "nombre": "HAPTOGLOBINA.",
+    "nbu": 9
+  },
+  {
+    "codigo": "660464",
+    "nombre": "HEINZ, CUERPOS DE (tinción)",
+    "nbu": 3
+  },
+  {
+    "codigo": "665751",
+    "nombre": "HELICOBACTER PYLORI, Ac. IgG Anti-",
+    "nbu": 16
+  },
+  {
+    "codigo": "665760",
+    "nombre": "HELICOBACTER PYLORI, Ac. IgM Anti-",
+    "nbu": 16
+  },
+  {
+    "codigo": "660465",
+    "nombre": "HEMATIES, RESISTENCIA GLOBULAR OSMOTICA (CURVA DE FRAGILIDAD OSMOTICA DE ERITROCITOS)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660466",
+    "nombre": "HEMATOCRITO.",
+    "nbu": 1
+  },
+  {
+    "codigo": "660468",
+    "nombre": "HEMOCULTIVO AEROBIOS (c/u)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660472",
+    "nombre": "HEMOGLOBINA - plasmática",
+    "nbu": 4
+  },
+  {
+    "codigo": "661070",
+    "nombre": "HEMOGLOBINA GLICOSILADA (Hb A1C)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660470",
+    "nombre": "HEMOGLOBINA, DOSAJE DE (Hb)",
+    "nbu": 1
+  },
+  {
+    "codigo": "660471",
+    "nombre": "HEMOGLOBINA, ELECTROFORESIS.",
+    "nbu": 11
+  },
+  {
+    "codigo": "660475",
+    "nombre": "HEMOGRAMA.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660479",
+    "nombre": "HEMOSIDERINA - urinaria",
+    "nbu": 9
+  },
+  {
+    "codigo": "660480",
+    "nombre": "HEPARINA, RESISTENCIA A LA (In Vitro)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661075",
+    "nombre": "HEPATITIS A, Ac. IgM Anti- (HAV IgM)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661080",
+    "nombre": "HEPATITIS B, Ac. Anti- \"Core\" IgG (HBc -IgG )",
+    "nbu": 15
+  },
+  {
+    "codigo": "665905",
+    "nombre": "HEPATITIS B, Ac. Anti- \"Core\" IgM (HBcM) - (RIA o ELISA)",
+    "nbu": 18
+  },
+  {
+    "codigo": "665914",
+    "nombre": "HEPATITIS B, Carga viral",
+    "nbu": 185
+  },
+  {
+    "codigo": "661090",
+    "nombre": "HEPATITIS B, Ac. de Superficie Anti- (HBsAc)",
+    "nbu": 20
+  },
+  {
+    "codigo": "661086",
+    "nombre": "HEPATITIS B, Antígeno de Superficie (Ag.HBs )",
+    "nbu": 12
+  },
+  {
+    "codigo": "661085",
+    "nombre": "HEPATITIS B, Antígeno e (Ag.HBe)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661095",
+    "nombre": "HEPATITIS C, Ac. IgG Anti- (HCV Ac IgG)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660481",
+    "nombre": "HEPATOGRAMA.",
+    "nbu": 6
+  },
+  {
+    "codigo": "666034",
+    "nombre": "HERPES SIMPLEX, 1 / 2 - Antic. Totales (IFI)",
+    "nbu": 30
+  },
+  {
+    "codigo": "660483",
+    "nombre": "HIDATIDOSIS (HAI)",
+    "nbu": 4
+  },
+  {
+    "codigo": "660484",
+    "nombre": "HIDATIDOSIS, Ac. IgG ó Totales Anti- (IFI)",
+    "nbu": 10
+  },
+  {
+    "codigo": "661100",
+    "nombre": "HIDATIDOSIS, Ac. IgG ó Totales Anti- (IFI)",
+    "nbu": 22
+  },
+  {
+    "codigo": "660487",
+    "nombre": "HIDROXINDOLACETICO, ÁCIDO.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660488",
+    "nombre": "HIDROXIPROLINA - urinaria.",
+    "nbu": 12
+  },
+  {
+    "codigo": "661105",
+    "nombre": "HIV, CARGA VIRAL.",
+    "nbu": 160
+  },
+  {
+    "codigo": "661110",
+    "nombre": "HIV, WESTERN- BLOT",
+    "nbu": 100
+  },
+  {
+    "codigo": "666452",
+    "nombre": "HOMOCISTEINA",
+    "nbu": 30
+  },
+  {
+    "codigo": "666455",
+    "nombre": "HOMOCISTINA, Orina",
+    "nbu": 15
+  },
+  {
+    "codigo": "660494",
+    "nombre": "HUDDLESSON, REACCION DE (Rosa de Bengala - Brucelosis).",
+    "nbu": 2
+  },
+  {
+    "codigo": "660532",
+    "nombre": "IDENTIFICACION SEROLÓGICA DE GERMENES.",
+    "nbu": 6
+  },
+  {
+    "codigo": "666606",
+    "nombre": "IgE ESPECÍFICA - INMUNOGLOBULINA E ESPECÍFICA.",
+    "nbu": 13
+  },
+  {
+    "codigo": "666652",
+    "nombre": "IgG - INMUNOGLUBULINA G, INTOLERANCIA ALIMENTICIA (c/u)",
+    "nbu": 10
+  },
+  {
+    "codigo": "669819",
+    "nombre": "VARICELA ZOSTER, Ac. IgG Anti-",
+    "nbu": 17
+  },
+  {
+    "codigo": "666708",
+    "nombre": "INDICE de INSULINO RESISTENCIA",
+    "nbu": 13.5
+  },
+  {
+    "codigo": "666713",
+    "nombre": "INDICE de LESIÓN RENAL (ABUMINA / CREATININA) -\r\nurinario",
+    "nbu": 15.5
+  },
+  {
+    "codigo": "660536",
+    "nombre": "INMUNOELECTROFORESIS LIQUIDOS BIOLOGICOS.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660535",
+    "nombre": "INMUNOELECTROFORESIS.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660537",
+    "nombre": "INMUNOGLOBULINA A (IgA)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660538",
+    "nombre": "INMUNOGLOBULINA D (IgD)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660539",
+    "nombre": "INMUNOGLOBULINA E (IgE)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660540",
+    "nombre": "INMUNOGLOBULINA G (IgG)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660541",
+    "nombre": "INMUNOGLOBULINA M (IgM)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660543",
+    "nombre": "INSULINA.",
+    "nbu": 11
+  },
+  {
+    "codigo": "660546",
+    "nombre": "IONOGRAMA - sérico.",
+    "nbu": 3.5
+  },
+  {
+    "codigo": "660547",
+    "nombre": "IONOGRAMA - urinario.",
+    "nbu": 3.5
+  },
+  {
+    "codigo": "666930",
+    "nombre": "LA, Ac. Anti- (LA/SSB)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660594",
+    "nombre": "LÁCTICO DEHIDROGENASA - LDH",
+    "nbu": 3
+  },
+  {
+    "codigo": "660596",
+    "nombre": "LÁCTICO DEHIDROGENASA ISOENZIMAS - LDH\r\nIsoenzimas.",
+    "nbu": 6
+  },
+  {
+    "codigo": "660593",
+    "nombre": "LÁCTICO, ÁCIDO - materia fecal.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660592",
+    "nombre": "LÁCTICO, ÁCIDO ENZIMATICO.",
+    "nbu": 10
+  },
+  {
+    "codigo": "660597",
+    "nombre": "LACTOGENO PLACENTARIO / SOMATOMAMOTROFINA",
+    "nbu": 20
+  },
+  {
+    "codigo": "660603",
+    "nombre": "LAZO, PRUEBA DEL",
+    "nbu": 1
+  },
+  {
+    "codigo": "660600",
+    "nombre": "LEPTOSPIRAS, INVESTIGACIÓN DE (fondo oscuro o coloraciones) - urinaria",
+    "nbu": 12
+  },
+  {
+    "codigo": "660606",
+    "nombre": "LEUCINAMINOPEPTIDASA (LAP)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660610",
+    "nombre": "LEVULINICO, ÁCIDO DELTA-AMINO",
+    "nbu": 10
+  },
+  {
+    "codigo": "660611",
+    "nombre": "LEVULINICO, DELTA DEHIDRATASA",
+    "nbu": 10
+  },
+  {
+    "codigo": "660612",
+    "nombre": "LH - HORMONA LUTEINIZANTE",
+    "nbu": 10
+  },
+  {
+    "codigo": "660613",
+    "nombre": "LIPASA, sérica.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660615",
+    "nombre": "LIPIDOGRAMA (Electroforético).",
+    "nbu": 7
+  },
+  {
+    "codigo": "667187",
+    "nombre": "LIPOPROTEINA a - Lp(a)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660619",
+    "nombre": "LIQUIDO CEFALORRAQUIDEO, Fco-Qco - Citológico.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660620",
+    "nombre": "LIQUIDO DE PUNCION, Examen Fco-Qco - Citológico.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660622",
+    "nombre": "LISTERIAS, Ac. Anti - (IFI - ELISA)",
+    "nbu": 9
+  },
+  {
+    "codigo": "660623",
+    "nombre": "LITIO (Li) (ISE - Ión selectivo - Fotometría de llama o fotometría de emisión)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660624",
+    "nombre": "LITIO (Li) (por Absorción Atómica - A.A.)",
+    "nbu": 20
+  },
+  {
+    "codigo": "667262",
+    "nombre": "LKM, Ac. Anti-",
+    "nbu": 20
+  },
+  {
+    "codigo": "660653",
+    "nombre": "MAGNESIO (Mg) - sérico.",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "660654",
+    "nombre": "MAGNESIO (Mg) - urinario.",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "660656",
+    "nombre": "MANTOUX, INTRADERMO-REACCION DE (PPD)",
+    "nbu": 20
+  },
+  {
+    "codigo": "661125",
+    "nombre": "MARCADOR TUMORAL de COLON (CA 19. 9)",
+    "nbu": 20
+  },
+  {
+    "codigo": "661120",
+    "nombre": "MARCADOR TUMORAL de MAMA (CA 15. 3)",
+    "nbu": 20
+  },
+  {
+    "codigo": "661115",
+    "nombre": "MARCADOR TUMORAL de OVARIO (CA 125)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660657",
+    "nombre": "MEDULOGRAMA.",
+    "nbu": 9
+  },
+  {
+    "codigo": "660660",
+    "nombre": "MERCURIO (Hg) - sérico o urinario.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660662",
+    "nombre": "METANEFRINAS FRACCIONADAS URINARIAS",
+    "nbu": 25
+  },
+  {
+    "codigo": "660663",
+    "nombre": "METANOL - urinario.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660665",
+    "nombre": "MICOLOGIA (Cultivo e Identificación).",
+    "nbu": 10
+  },
+  {
+    "codigo": "660664",
+    "nombre": "MICOLOGIA (Directo - Coloración).",
+    "nbu": 4
+  },
+  {
+    "codigo": "661130",
+    "nombre": "MICROALBUMINURIA / ALBUMINA URINARIA",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "667503",
+    "nombre": "MICROGLOBULINA BETA 2",
+    "nbu": 18
+  },
+  {
+    "codigo": "667571",
+    "nombre": "MITOCONDRIAL M2, Ac. Anti- (AMA M2)",
+    "nbu": 27
+  },
+  {
+    "codigo": "660667",
+    "nombre": "MOCO CERVICAL, CRISTALIZACION",
+    "nbu": 2
+  },
+  {
+    "codigo": "660668",
+    "nombre": "MOCO NASAL, PH - CITOLOGICO.",
+    "nbu": 2
+  },
+  {
+    "codigo": "661135",
+    "nombre": "MONITOREO de FARMACOS para ENF. CRONICAS I\r\n(Anticonvulsivantes I)",
+    "nbu": 15
+  },
+  {
+    "codigo": "661136",
+    "nombre": "MONITOREO de FARMACOS para ENF. CRONICAS II\r\n(Anticonvulsivantes II)",
+    "nbu": 24
+  },
+  {
+    "codigo": "661137",
+    "nombre": "MONITOREO de FARMACOS para ENF. CRONICAS III\r\n(Anticonvulsivantes III)",
+    "nbu": 60
+  },
+  {
+    "codigo": "660669",
+    "nombre": "MONONUCLEOSIS (Aglutinación - Test de Látex o Monotest).",
+    "nbu": 3
+  },
+  {
+    "codigo": "660670",
+    "nombre": "MONONUCLEOSIS HEMOAGLUTINACION (Paul\r\nBunnell)",
+    "nbu": 3
+  },
+  {
+    "codigo": "660670",
+    "nombre": "MONONUCLEOSIS HEMOAGLUTINACION (Paul\r\nBunnell)",
+    "nbu": 3
+  },
+  {
+    "codigo": "660671",
+    "nombre": "MONONUCLEOSIS.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660672",
+    "nombre": "MONÓXIDO de CARBONO.",
+    "nbu": 5
+  },
+  {
+    "codigo": "660673",
+    "nombre": "MORFINA OPIACEOS, DERIVADOS - líquidos biológicos.",
+    "nbu": 12
+  },
+  {
+    "codigo": "660684",
+    "nombre": "MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES",
+    "nbu": 26
+  },
+  {
+    "codigo": "660531",
+    "nombre": "MYCOBACTERIUM, IDENTIFICACION.",
+    "nbu": 10
+  },
+  {
+    "codigo": "661140",
+    "nombre": "MYCOPLASMA PNEUMONIAE Ac Anti-IgG",
+    "nbu": 18
+  },
+  {
+    "codigo": "660695",
+    "nombre": "NORADRENALINA, sérica - CATECOLAMINA",
+    "nbu": 25
+  },
+  {
+    "codigo": "660696",
+    "nombre": "NORADRENALINA, urinaria  - CATECOLAMINA",
+    "nbu": 25
+  },
+  {
+    "codigo": "660702",
+    "nombre": "NUCLEOTIDASA - 5' N",
+    "nbu": 4
+  },
+  {
+    "codigo": "660711",
+    "nombre": "ORINA COMPLETA.",
+    "nbu": 3
+  },
+  {
+    "codigo": "660714",
+    "nombre": "OSMOLARIDAD - CLEARENCE (sangre - orina)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660715",
+    "nombre": "OSMOLARIDAD - suero.",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "660732",
+    "nombre": "PAPANICOLAOU ENDOCERVICAL",
+    "nbu": 9
+  },
+  {
+    "codigo": "660734",
+    "nombre": "PAPANICOLAOU EXOCERVICAL",
+    "nbu": 9
+  },
+  {
+    "codigo": "660736",
+    "nombre": "PARASITOLOGICO en MATERIA FECAL.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660737",
+    "nombre": "PARASITOS HEMATICOS.",
+    "nbu": 6
+  },
+  {
+    "codigo": "660738",
+    "nombre": "PARASITOS SUPERIORES.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660739",
+    "nombre": "PARATHORMONA - PTH",
+    "nbu": 13.5
+  },
+  {
+    "codigo": "668281",
+    "nombre": "PEPTIDO C",
+    "nbu": 18
+  },
+  {
+    "codigo": "668284",
+    "nombre": "PÉPTIDO CITRULINADO CICLICO - Ac. Anti- IgG (Ac.\r\nAnti- CCP / PCC)",
+    "nbu": 50
+  },
+  {
+    "codigo": "668298",
+    "nombre": "PERFIL LIPÍDICO",
+    "nbu": 11
+  },
+  {
+    "codigo": "668315",
+    "nombre": "PEROXIDASA TIROIDEO, Ac. Anti- (ATPO / TPO)",
+    "nbu": 12
+  },
+  {
+    "codigo": "660740",
+    "nombre": "PEROXIDASAS, TINCION",
+    "nbu": 5
+  },
+  {
+    "codigo": "660741",
+    "nombre": "PH - líquidos biológicos.",
+    "nbu": 2
+  },
+  {
+    "codigo": "660745",
+    "nombre": "PLAQUETARIOS, FACTORES",
+    "nbu": 10
+  },
+  {
+    "codigo": "660746",
+    "nombre": "PLAQUETAS, RECUENTO DE",
+    "nbu": 1
+  },
+  {
+    "codigo": "660747",
+    "nombre": "PLASMA RECALCIFICADO, TIEMPO DE",
+    "nbu": 1
+  },
+  {
+    "codigo": "660748",
+    "nombre": "PLASMINOGENO (IDR)",
+    "nbu": 5
+  },
+  {
+    "codigo": "660749",
+    "nombre": "PLOMO (Pb) - sérico o urinario.",
+    "nbu": 20
+  },
+  {
+    "codigo": "660751",
+    "nombre": "PORFIRINAS o UROPORFIRINAS - urinarias",
+    "nbu": 15
+  },
+  {
+    "codigo": "660752",
+    "nombre": "PORFOBILINOGENO (cualitativo) - urinario.",
+    "nbu": 12
+  },
+  {
+    "codigo": "661142",
+    "nombre": "PREPARACIÓN DE SANGRE A TRANSFUNDIR (MÓDULO TRANSFUSIONAL)",
+    "nbu": 118
+  },
+  {
+    "codigo": "660758",
+    "nombre": "PROGESTERONA - Pg.",
+    "nbu": 11
+  },
+  {
+    "codigo": "660759",
+    "nombre": "PROLACTINA (Prl)",
+    "nbu": 10
+  },
+  {
+    "codigo": "660761",
+    "nombre": "PROTEINA C REACTIVA - PCR",
+    "nbu": 5
+  },
+  {
+    "codigo": "660763",
+    "nombre": "PROTEINA TOTALES.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660766",
+    "nombre": "PROTEINOGRAMA - líquidos biológicos",
+    "nbu": 5
+  },
+  {
+    "codigo": "660765",
+    "nombre": "PROTEINOGRAMA ELECTROFORÉTICO - LCR",
+    "nbu": 33
+  },
+  {
+    "codigo": "660764",
+    "nombre": "PROTEINOGRAMA ELECTROFORÉTICO, en suero",
+    "nbu": 5
+  },
+  {
+    "codigo": "660767",
+    "nombre": "PROTEINURIA.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660768",
+    "nombre": "PROTOPORFIRINAS - eritrocitaria",
+    "nbu": 12
+  },
+  {
+    "codigo": "660769",
+    "nombre": "PROTROMBINA, CONSUMO DE",
+    "nbu": 2
+  },
+  {
+    "codigo": "660770",
+    "nombre": "PROTROMBINA, RIN",
+    "nbu": 3
+  },
+  {
+    "codigo": "660771",
+    "nombre": "PROTROMBINA, TIEMPO DE (TP)",
+    "nbu": 2
+  },
+  {
+    "codigo": "660772",
+    "nombre": "PSEUDOCOLINESTERASA (CHE) o BUTIRILCOLINESTERASA.",
+    "nbu": 4
+  },
+  {
+    "codigo": "660801",
+    "nombre": "QUIMIOTRIPSINA.",
+    "nbu": 30
+  },
+  {
+    "codigo": "668802",
+    "nombre": "RECEPTOR de TSH, Ac. Anti- (TRAB's o TRAB o TBII)",
+    "nbu": 40
+  },
+  {
+    "codigo": "660812",
+    "nombre": "RENINA - ANGIOTESINA.",
+    "nbu": 18
+  },
+  {
+    "codigo": "660818",
+    "nombre": "RETICULOCITOS, RECUENTO DE",
+    "nbu": 2
+  },
+  {
+    "codigo": "660813",
+    "nombre": "Rho FACTOR - GRUPO SANGUINEO.",
+    "nbu": 0
+  },
+  {
+    "codigo": "660815",
+    "nombre": "Rho FACTOR c CHICA",
+    "nbu": 2
+  },
+  {
+    "codigo": "660814",
+    "nombre": "Rho FACTOR C GRANDE",
+    "nbu": 2
+  },
+  {
+    "codigo": "660817",
+    "nombre": "Rho FACTOR e CHICA",
+    "nbu": 2
+  },
+  {
+    "codigo": "660816",
+    "nombre": "Rho FACTOR E GRANDE",
+    "nbu": 2
+  },
+  {
+    "codigo": "668905",
+    "nombre": "Ro, Ac. Anti- (Ro/SSA)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660820",
+    "nombre": "ROSSE RAGAN, PRUEBA DE (RR)",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "668939",
+    "nombre": "ROTAVIRUS, Ag.",
+    "nbu": 22
+  },
+  {
+    "codigo": "661145",
+    "nombre": "RUBEOLA, Ac. IgG Anti-",
+    "nbu": 15
+  },
+  {
+    "codigo": "661150",
+    "nombre": "RUBEOLA, Ac. IgM Anti-",
+    "nbu": 15
+  },
+  {
+    "codigo": "660831",
+    "nombre": "SALICILATOS.",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "660832",
+    "nombre": "SALMONELLA, ANTICUERPOS (IFI - ELISA)",
+    "nbu": 6
+  },
+  {
+    "codigo": "660833",
+    "nombre": "SANGRE OCULTA - materia fecal (SOMF) - inmunológico",
+    "nbu": 8
+  },
+  {
+    "codigo": "661196",
+    "nombre": "SCREENING NEONATAL x 6 (TSH, FENIL ALANINA y TIR - BIOTINIDASA, GALACTOSEMIA y 17-HO-\r\nPROGESTERONA - Neonatales)",
+    "nbu": 43
+  },
+  {
+    "codigo": "669016",
+    "nombre": "SELENIO (AA) - sérico",
+    "nbu": 20
+  },
+  {
+    "codigo": "660835",
+    "nombre": "SEROTONINA - sérica.",
+    "nbu": 24
+  },
+  {
+    "codigo": "660837",
+    "nombre": "SIDEROFILINA, CAPACIDAD de SATURACIÓN.",
+    "nbu": 9
+  },
+  {
+    "codigo": "660838",
+    "nombre": "SIMS - HUHNER, TEST DE",
+    "nbu": 20
+  },
+  {
+    "codigo": "669110",
+    "nombre": "SM, Ac. Anti-",
+    "nbu": 15
+  },
+  {
+    "codigo": "660841",
+    "nombre": "SOMATOTROFINA (STH)",
+    "nbu": 12
+  },
+  {
+    "codigo": "660846",
+    "nombre": "SUBTIPO HEMOGLOBINA A2, DETERMINACION DE\r\n(electroforesis)",
+    "nbu": 11
+  },
+  {
+    "codigo": "661170",
+    "nombre": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA\r\n(cualitativa) - HCG o β-HCG - Sub β",
+    "nbu": 8
+  },
+  {
+    "codigo": "661175",
+    "nombre": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA\r\n(cuantitativa) -  HCG o β-HCG - Sub β",
+    "nbu": 14
+  },
+  {
+    "codigo": "660847",
+    "nombre": "SUDOR, TEST DE",
+    "nbu": 15
+  },
+  {
+    "codigo": "660862",
+    "nombre": "TALIO (Tl) - urinario.",
+    "nbu": 20
+  },
+  {
+    "codigo": "661180",
+    "nombre": "TEST RAPIDO en FAUCES para STREPTOCOCCUS β- HEMOLÍTICO Grupo \"A\"",
+    "nbu": 12.5
+  },
+  {
+    "codigo": "660863",
+    "nombre": "TESTOSTERONA - To",
+    "nbu": 11
+  },
+  {
+    "codigo": "661185",
+    "nombre": "TESTOSTERONA BIODISPONIBLE",
+    "nbu": 25
+  },
+  {
+    "codigo": "669375",
+    "nombre": "TESTOSTERONA LIBRE (To-L)",
+    "nbu": 15
+  },
+  {
+    "codigo": "669443",
+    "nombre": "TIROGLOBULINA (TGs)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660865",
+    "nombre": "TIROTROFINA - TSH",
+    "nbu": 9
+  },
+  {
+    "codigo": "660867",
+    "nombre": "TIROXINA EFECTIVA - LIBRE (FT4 / T4L)",
+    "nbu": 9
+  },
+  {
+    "codigo": "660866",
+    "nombre": "TIROXINA TOTAL - T4",
+    "nbu": 9
+  },
+  {
+    "codigo": "661160",
+    "nombre": "TORCH (Toxoplasmosis , Rubeola, Citomegalovirus y Herpes 1 y 2 )",
+    "nbu": 50
+  },
+  {
+    "codigo": "660870",
+    "nombre": "TOXOPLASMOSIS (HA)",
+    "nbu": 4
+  },
+  {
+    "codigo": "660871",
+    "nombre": "TOXOPLASMOSIS (IFI)",
+    "nbu": 6
+  },
+  {
+    "codigo": "669571",
+    "nombre": "TOXOPLASMOSIS, Ac. IgG Anti- (ELISA)",
+    "nbu": 10
+  },
+  {
+    "codigo": "669580",
+    "nombre": "TOXOPLASMOSIS, Ac. IgM Anti- (ELISA)",
+    "nbu": 14
+  },
+  {
+    "codigo": "660873",
+    "nombre": "TRANSAMINASA, GLUTAMICO OXALACETICA (GOT / AST)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660874",
+    "nombre": "TRANSAMINASA, GLUTAMICO PIRUVICA (GPT / AGT)",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660875",
+    "nombre": "TRANSFERRINA",
+    "nbu": 6
+  },
+  {
+    "codigo": "669622",
+    "nombre": "TRANSGLUTAMINASA, Ac. IgA Anti- (TGA)",
+    "nbu": 23
+  },
+  {
+    "codigo": "669631",
+    "nombre": "TRANSGLUTAMINASA, Ac. IgG Anti- (TGG)",
+    "nbu": 23
+  },
+  {
+    "codigo": "660602",
+    "nombre": "TRICHINOSIS, INVESTIGACIÓN DE",
+    "nbu": 30
+  },
+  {
+    "codigo": "660876",
+    "nombre": "TRIGLICERIDOS (Tg)",
+    "nbu": 2.5
+  },
+  {
+    "codigo": "660878",
+    "nombre": "TRIIODOTIRONINA TOTAL - T3",
+    "nbu": 9
+  },
+  {
+    "codigo": "660879",
+    "nombre": "TROMBINA, PRUEBA DE GENERACIÓN DE LA",
+    "nbu": 3
+  },
+  {
+    "codigo": "660880",
+    "nombre": "TROMBINA, TIEMPO DE",
+    "nbu": 3
+  },
+  {
+    "codigo": "660887",
+    "nombre": "TROMBOPLASTINA, TIEMPO DE (KPTT / TTPC / KT)",
+    "nbu": 2
+  },
+  {
+    "codigo": "669734",
+    "nombre": "TROPONINA T (cualitativo) - TnT-cuali",
+    "nbu": 17
+  },
+  {
+    "codigo": "669735",
+    "nombre": "TROPONINA T (cuantitativo) TnT-cuanti",
+    "nbu": 25
+  },
+  {
+    "codigo": "660901",
+    "nombre": "UREA, CLEARENCE DE",
+    "nbu": 3
+  },
+  {
+    "codigo": "660902",
+    "nombre": "UREA, sérica.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660903",
+    "nombre": "URETRAL, EXUDADO (Directo y Cultivo).",
+    "nbu": 11
+  },
+  {
+    "codigo": "661200",
+    "nombre": "URGENCIAS.-",
+    "nbu": 3
+  },
+  {
+    "codigo": "660904",
+    "nombre": "ÚRICO, ÁCIDO - sérico.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660905",
+    "nombre": "ÚRICO, ÁCIDO - urinario.",
+    "nbu": 1.5
+  },
+  {
+    "codigo": "660907",
+    "nombre": "UROCITOGRAMA",
+    "nbu": 4
+  },
+  {
+    "codigo": "660911",
+    "nombre": "UROCULTIVO (MODULO)",
+    "nbu": 20
+  },
+  {
+    "codigo": "660923",
+    "nombre": "UROPROTEINOGRAMA",
+    "nbu": 33
+  },
+  {
+    "codigo": "660933",
+    "nombre": "V D R L / USR",
+    "nbu": 4
+  },
+  {
+    "codigo": "660931",
+    "nombre": "VAGINAL, EXUDADO o FLUJO (Directo y Cultivo).",
+    "nbu": 16
+  },
+  {
+    "codigo": "660932",
+    "nombre": "VAINILLIN MANDELICO, ÁCIDO - urinario (AVM) (HPLC)",
+    "nbu": 15
+  },
+  {
+    "codigo": "660937",
+    "nombre": "VITAMINA A.",
+    "nbu": 37
+  },
+  {
+    "codigo": "660938",
+    "nombre": "VITAMINA B12.",
+    "nbu": 15
+  },
+  {
+    "codigo": "660938",
+    "nombre": "VITAMINA B12.",
+    "nbu": 15
+  },
+  {
+    "codigo": "669898",
+    "nombre": "VITAMINA C (plaquetaria)",
+    "nbu": 30
+  },
+  {
+    "codigo": "669913",
+    "nombre": "VITAMINA D3 (25-HIDROXICALCIFEROL O\r\nCOLECALCIFEROL)",
+    "nbu": 37
+  },
+  {
+    "codigo": "660939",
+    "nombre": "VITAMINA E.",
+    "nbu": 37
+  },
+  {
+    "codigo": "660953",
+    "nombre": "WIDAL, REACCION DE",
+    "nbu": 4
+  },
+  {
+    "codigo": "660982",
+    "nombre": "ZINC (Zn) - sérico.",
+    "nbu": 12
+  },
+  {
+    "codigo": "660981",
+    "nombre": "ZINC ERITROCITARIO - PROTOPORFIRINA.",
+    "nbu": 12
+  }
+]
